@@ -17,7 +17,9 @@ const main=document.querySelector('main'),nav=document.querySelector('nav');
 function el(parent,tag,text,cls){const x=document.createElement(tag);if(text)x.textContent=text;if(cls)x.className=cls;parent.append(x);return x}
 function go(key){location.hash=encodeURIComponent(key)}
 function button(parent,title,key,cls){const b=el(parent,'button',title,cls);b.onclick=()=>go(key);return b}
-for(const name of ['Studies','Topics','Essays','About'])button(nav,name,name);
+for(const name of ['Studies','Topics','Essays'])button(nav,name,name);
+el(nav,'a','Quotations').href='quotations.html';
+button(nav,'About','About');
 function link(parent,title,url){const a=el(parent,'a',title);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}
 function list(parent,keys){
  const box=el(parent,'div','','columns');

@@ -38,3 +38,7 @@
 #urhome .count{font:14px system-ui;color:#655e53;margin:18px 0}
 #urhome .ur h1 a{font:inherit;border:0;padding:0;text-decoration:none}
 @media(max-width:650px){#urhome .journal main{display:block;padding:24px 0}#urhome .shelf{margin-top:24px}#urhome .journal header{font-size:10px;letter-spacing:1px}#urhome .ur nav{gap:15px}#urhome .ur button{font-size:14px}#urhome .journal h1{font-size:8.5vw}}
+
+#urhome .ur nav a{font:500 14px system-ui;padding:12px 0;border:0}
+#urhome .ur nav a:hover,#urhome .ur nav a:focus-visible{color:var(--tone)}
+@media(max-width:430px){#urhome .ur nav{gap:2.5vw}#urhome .ur nav :is(a,button){font-size:13px}}

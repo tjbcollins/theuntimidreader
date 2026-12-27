@@ -27,3 +27,6 @@ aside a{display:block;margin:5px 0}
 footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:15px}
 @media(max-width:560px){body{font-size:17px}.wrap{padding:18px 5%}header{padding-top:26px}}
 @media print{body,html{background:white;font-size:11pt}.wrap{padding:0}nav,aside,footer,.download{display:none}.brand{font-size:17pt}header{padding:0}img{break-inside:avoid}}
+
+nav{flex-wrap:wrap;row-gap:4px}nav a{padding:5px 0}
+@media(max-width:430px){nav{font-size:13px;column-gap:2.5vw}}
