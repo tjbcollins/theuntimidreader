@@ -13,7 +13,7 @@
 #urhome .journal header{font:11px system-ui;letter-spacing:2px;text-transform:uppercase;border-bottom:1px solid;padding-bottom:10px}
 #urhome .journal h1{text-align:center;padding:20px 0}
 #urhome .journal nav{border-block:3px double}
-#urhome .journal main{display:grid;grid-template-columns:1fr 1fr;gap:7%;padding:38px 0}
+#urhome .intro{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:7%;border-bottom:1px solid var(--rule);padding-bottom:28px;margin-bottom:28px}
 #urhome .lead p{font:normal clamp(18px,2.75cqi,26px)/1.21 Georgia;letter-spacing:-.025em;margin:18px 0}
 #urhome .lead i{color:var(--tone)}
 :root{color-scheme:light;background:#faf6eb}body{margin:0}#urhome .ur{--scale:6.75cqi;max-width:1120px;margin:auto;min-height:100vh;padding:35px clamp(20px,5vw,64px)}
@@ -37,11 +37,13 @@
 #urhome .legal{font:13px/1.5 Georgia;text-transform:none;letter-spacing:0;color:#625b50;max-width:75ch}
 #urhome .count{font:14px system-ui;color:#655e53;margin:18px 0}
 #urhome .ur h1 a{font:inherit;border:0;padding:0;text-decoration:none}
-@media(max-width:650px){#urhome .journal main{display:block;padding:24px 0}#urhome .shelf{margin-top:24px}#urhome .journal header{font-size:10px;letter-spacing:1px}#urhome .ur nav{gap:15px}#urhome .ur button{font-size:14px}#urhome .journal h1{font-size:8.5vw}}
+@media(max-width:650px){#urhome .journal main{display:block;padding:24px 0}#urhome .journal header{font-size:10px;letter-spacing:1px}#urhome .ur nav{gap:15px}#urhome .ur button{font-size:14px}#urhome .journal h1{font-size:8.5vw}}
 
 #urhome .ur nav a{font:500 14px system-ui;padding:12px 0;border:0}
 #urhome .ur nav a:hover,#urhome .ur nav a:focus-visible{color:var(--tone)}
 @media(max-width:430px){#urhome .ur nav{gap:2.5vw}#urhome .ur nav :is(a,button){font-size:13px}}
-#urhome .hammerhead{display:block;grid-column:1/-1;width:min(84%,295px);height:auto;margin:0 auto;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.24) brightness(1.31);clip-path:inset(0 1% 0 0)}
-@media(max-width:650px){#urhome .hammerhead{width:min(74%,245px);margin-top:26px}}
-#urhome .journal main:has(.hammerhead){row-gap:24px}
+#urhome .hammerhead{display:block;width:min(84%,295px);height:auto;margin:0 auto;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.24) brightness(1.31);clip-path:inset(0 1% 0 0)}
+@media(max-width:650px){
+ #urhome .intro{display:block;padding-bottom:18px;margin-bottom:20px}
+ #urhome .hammerhead{width:min(60%,200px)}
+}

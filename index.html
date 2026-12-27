@@ -34,18 +34,19 @@ function entry(parent,key,row){
  if(type==='PDF'&&file.startsWith('Lk 11 37-54'))el(d,'span','Includes the discussion question on liturgy and sacraments.','desc')
 }
 function home(){
- main.className='';main.innerHTML='<div class="lead"><small>For group discussion</small><p>Often discussion questions are aimed at the timid reader. <i>The questions here aren’t.</i></p></div><div class="shelf"><small>Selected studies</small></div>';
- button(main.firstChild,'Browse all studies →','Studies','go');
- const shelf=main.lastChild;
- const art=el(main,'img','','hammerhead');art.alt='A hammerhead shark amid breaking waves';art.width=960;art.height=753;art.src='hammerhead.webp';
- for(const [ref,title,name] of [['John 15','The Vine and the Branches','John 15 Vine and the Branches Questions Part 1'],['Isaiah 6–12','The call of Isaiah','Isaiah 6-12 Questions'],['Hebrews 11','The hall of faith · Jim Smith','Hebrews 11, Jim Smith, participant copy']]){
- const r=Object.values(data).flat().find(x=>x[4]===name);
- if(r){const a=link(shelf,title,r[1]);a.prepend(document.createElement('small'));a.firstChild.textContent=ref+'  /  PDF ↗'}
- }
+ const intro=el(main,'div','','intro');
+ const lead=el(intro,'div','','lead');
+ el(lead,'small','For group discussion');
+ const statement=el(lead,'p','Often discussion questions are aimed at the timid reader. ');
+ el(statement,'i','The questions here aren’t.');
+ const art=el(intro,'img','','hammerhead');
+ art.alt='A hammerhead shark amid breaking waves';
+ art.width=960;art.height=753;art.src='hammerhead.webp';
+ browse('Browse all studies');
 }
 function clean(s){return s.toLowerCase().replace(/[–—]/g,'-').replace(/[^a-z0-9]+/g,' ').trim()}
-function browse(){
- el(main,'h2','Find a study');
+function browse(title='Find a study'){
+ el(main,'h2',title);
  const input=el(main,'input');input.type='search';input.placeholder='Search by book, passage, title or topic';input.setAttribute('aria-label',input.placeholder);
  const summary=el(main,'div','','count');summary.setAttribute('aria-live','polite');
  const results=el(main,'div');
