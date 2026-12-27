@@ -42,3 +42,6 @@
 #urhome .ur nav a{font:500 14px system-ui;padding:12px 0;border:0}
 #urhome .ur nav a:hover,#urhome .ur nav a:focus-visible{color:var(--tone)}
 @media(max-width:430px){#urhome .ur nav{gap:2.5vw}#urhome .ur nav :is(a,button){font-size:13px}}
+#urhome .hammerhead{display:block;grid-column:1/-1;width:min(84%,295px);height:auto;margin:0 auto;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.24) brightness(1.31);clip-path:inset(0 1% 0 0)}
+@media(max-width:650px){#urhome .hammerhead{width:min(74%,245px);margin-top:26px}}
+#urhome .journal main:has(.hammerhead){row-gap:24px}
